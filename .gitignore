@@ -49,3 +49,5 @@ apps/mobile/build/
 apps/mobile/.packages
 .vercel
 .env*.local
+
+.env.vercel
